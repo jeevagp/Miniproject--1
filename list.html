@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List View – Taskly</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <style>
+      
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo"><i class="fas fa-tasks"></i><span>Taskly</span></div>
+        <div class="user-avatar">JD</div>
+    </div>
+</header>
+
+<div class="main-layout">
+    <aside>
+        <p class="nav-title">Menu</p>
+        <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link"><i class="fas fa-columns"></i> Dashboard</a></li>
+            <li><a href="list.html" class="nav-link active"><i class="fas fa-list-ul"></i> List View</a></li>
+            <li><a href="calendar.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Calendar</a></li>
+            <li><a href="analytics.html" class="nav-link"><i class="fas fa-chart-pie"></i> Analytics</a></li>
+        </ul>
+       
+    </aside>
+
+    <main>
+        <h1 class="page-title">All Tasks – List View</h1>
+        <div class="filters">
+            <div class="filter-btn active" data-status="all">All</div>
+            <div class="filter-btn" data-status="todo">To Do</div>
+            <div class="filter-btn" data-status="doing">Doing</div>
+            <div class="filter-btn" data-status="done">Done</div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Task</th>
+                    <th>Description</th>
+                    <th>Status</th>
+                    <th>Priority</th>
+                    <th>Due</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-status="todo">
+                    <td data-label="Task">Design new landing page</td>
+                    <td data-label="Desc">Create wireframes and mockups.</td>
+                    <td data-label="Status"><i class="fas fa-circle" style="color:#a0aec0;"></i> To Do</td>
+                    <td data-label="Priority"><span class="priority priority-high">High</span></td>
+                    <td data-label="Due">Oct 28</td>
+                </tr>
+                <tr data-status="todo">
+                    <td data-label="Task">Review pull requests</td>
+                    <td data-label="Desc">Check code quality.</td>
+                    <td data-label="Status"><i class="fas fa-circle" style="color:#a0aec0;"></i> To Do</td>
+                    <td data-label="Priority"><span class="priority priority-medium">Medium</span></td>
+                    <td data-label="Due">Today</td>
+                </tr>
+                <tr data-status="doing">
+                    <td data-label="Task">Implement user authentication</td>
+                    <td data-label="Desc">Set up JWT tokens.</td>
+                    <td data-label="Status"><i class="fas fa-circle" style="color:#fbbf24;"></i> Doing</td>
+                    <td data-label="Priority"><span class="priority priority-high">High</span></td>
+                    <td data-label="Due">Oct 31</td>
+                </tr>
+                <tr data-status="done">
+                    <td data-label="Task">Fix mobile navigation bug</td>
+                    <td data-label="Desc">Hamburger menu not closing.</td>
+                    <td data-label="Status"><i class="fas fa-circle" style="color:#48bb78;"></i> Done</td>
+                    <td data-label="Priority"><span class="priority priority-high">High</span></td>
+                    <td data-label="Due">Oct 25</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+</div>
+
+<footer>
+    <p>© 2025 Taskly. All rights reserved.</p>
+    <div class="social-links">
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    </div>
+</footer>
+
+</body>
+</html>

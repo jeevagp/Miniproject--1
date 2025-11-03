@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board – Taskly</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo"><i class="fas fa-tasks"></i><span>Taskly</span></div>
+        <div class="user-avatar">JD</div>
+        <h3>Jeeva</h3>
+    </div>
+</header>
+
+<div class="main-layout">
+    <aside>
+        <p class="nav-title">Menu</p>
+        <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link active"><i class="fas fa-columns"></i> Dashboard</a></li>
+            <li><a href="list.html" class="nav-link"><i class="fas fa-list-ul"></i> List View</a></li>
+            <li><a href="calendar.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Calendar</a></li>
+            <li><a href="analytics.html" class="nav-link"><i class="fas fa-chart-pie"></i> Analytics</a></li>
+        </ul>
+       
+    </aside>
+
+    <main>
+        <h1 class="page-title">My Tasks</h1>
+        <div class="kanban-board">
+
+           
+            <div class="column">
+                <div class="column-header">
+                    <div class="column-title"><i class="fas fa-circle" style="color:#a0aec0;font-size:.6rem;"></i> To Do</div>
+                    <span class="task-count">4</span>
+                </div>
+                <div class="task-card"><div class="task-title">Design new landing page</div><p class="task-desc">Create wireframes and mockups.</p><div class="task-meta"><span class="priority priority-high">High</span><span>Nov 02</span></div></div>
+                <div class="task-card"><div class="task-title">Review pull requests</div><p class="task-desc">Check code quality.</p><div class="task-meta"><span class="priority priority-medium">Medium</span><span>Today</span></div></div>
+                <div class="task-card"><div class="task-title">Update documentation</div><p class="task-desc">Add new API endpoints.</p><div class="task-meta"><span class="priority priority-low">Low</span><span>Nov 30</span></div></div>
+                <div class="add-task-btn"><i class="fas fa-plus"></i> Add a task</div>
+            </div>
+
+          
+            <div class="column">
+                <div class="column-header">
+                    <div class="column-title"><i class="fas fa-circle" style="color:#fbbf24;font-size:.6rem;"></i> Doing</div>
+                    <span class="task-count">2</span>
+                </div>
+                <div class="task-card"><div class="task-title">Implement user authentication</div><p class="task-desc">Set up JWT tokens.</p><div class="task-meta"><span class="priority priority-high">High</span><span>Nov 31</span></div></div>
+                <div class="task-card"><div class="task-title">Write unit tests</div><p class="task-desc">Achieve 80% coverage.</p><div class="task-meta"><span class="priority priority-medium">Medium</span><span>Tomorrow</span></div></div>
+                <div class="add-task-btn"><i class="fas fa-plus"></i> Add a task</div>
+            </div>
+
+           
+            <div class="column">
+                <div class="column-header">
+                    <div class="column-title"><i class="fas fa-circle" style="color:#48bb78;font-size:.6rem;"></i> Done</div>
+                    <span class="task-count">3</span>
+                </div>
+                <div class="task-card"><div class="task-title">Fix mobile navigation bug</div><p class="task-desc">Hamburger menu not closing.</p><div class="task-meta"><span class="priority priority-high">High</span><span>Nov 25</span></div></div>
+                <div class="task-card"><div class="task-title">Deploy to staging</div><p class="task-desc">Push latest changes.</p><div class="task-meta"><span class="priority priority-medium">Medium</span><span>Nov 24</span></div></div>
+                <div class="add-task-btn"><i class="fas fa-plus"></i> Add a task</div>
+            </div>
+
+        </div>
+    </main>
+</div>
+
+<footer>
+    <p>© 2025 Taskly. All rights reserved.</p>
+    <div class="social-links">
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    </div>
+</footer>
+
+</body>
+</html>
